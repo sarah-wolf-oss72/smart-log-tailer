@@ -1,0 +1,11 @@
+# sarah-wolf-oss72 local ignores (761f6e)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+coverage.xml
